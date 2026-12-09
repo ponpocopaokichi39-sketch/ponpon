@@ -66,10 +66,27 @@ py make_sample.py      # input に3店舗分のサンプルデータを作る
 | 紅茶 50g | 18 | 117 | 93,600 |
 | **合計** | **60** | **398** | **432,720** |
 
+## VBA（Excel マクロ）版
+
+Python をインストールせず、**Excel だけで動く**マクロ版も用意しています。
+
+| ファイル | 内容 |
+|---|---|
+| `vba/ExcelMerge_sample.xlsm` | マクロ入りのブック。開いてボタンを押すだけで使えます |
+| `vba/ExcelMerge.bas` | マクロのソースコード（ほかのブックにも取り込めます） |
+
+### 使い方
+1. `ExcelMerge_sample.xlsm` を開き、「コンテンツの有効化」を押す
+2. 「フォルダを選んで結合・集計」ボタンを押す
+3. 結合したいファイルが入ったフォルダを選ぶ
+
+集計する列は、コード冒頭の `GROUP_HEADER`（集計の単位）と `SUM_HEADERS`（合計する列）で変更できます。
+Python 版と同じサンプルデータで、同じ集計結果になることを確認しています。
+
 ## 動作環境
 - Windows 10 / 11
-- Python 3.9 以上
-- openpyxl
+- Python 版：Python 3.9 以上、openpyxl
+- VBA 版：Microsoft Excel（Windows 版）
 
 ---
 

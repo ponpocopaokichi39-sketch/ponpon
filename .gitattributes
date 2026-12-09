@@ -1,0 +1,4 @@
+# VBA エディタは Shift-JIS で読み込むため、作業ファイルは cp932 / CRLF。
+# リポジトリ内（GitHub 表示）は UTF-8 で保存される。
+*.bas text working-tree-encoding=cp932 eol=crlf
+*.xlsm binary
